@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Portfolio — Interactive Frontend App</title>
+  <link rel="stylesheet" href="style.css" />
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&family=Poppins:wght@600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="site-header">
+    <div class="brand">
+      <h1>SVS<span class="dot">.</span></h1>
+      <p class="tag">Front-end Developer — Internship Submission</p>
+    </div>
+    <nav class="nav">
+      <a href="#about" class="nav-link">About</a>
+      <a href="#projects" class="nav-link">Projects</a>
+      <a href="#todo" class="nav-link">To-Do</a>
+      <a href="#products" class="nav-link">Products</a>
+      <a href="#contact" class="nav-link cta">Contact</a>
+    </nav>
+  </header>
+
+  <main class="main">
+    <!-- HERO / ABOUT -->
+    <section id="about" class="panel hero">
+      <div class="hero-left">
+        <h2>Hi, I'm <span>SVS</span></h2>
+        <p class="lead">A front-end developer building elegant, accessible, and interactive web interfaces using HTML, CSS, and JavaScript.</p>
+        <div class="hero-actions">
+          <a href="#projects" class="btn">See Projects</a>
+          <a href="#contact" class="btn btn-outline">Hire / Intern</a>
+        </div>
+      </div>
+      <div class="hero-right">
+        <div class="card profile-card">
+          <div class="avatar">SV</div>
+          <h3>SVS — Frontend Dev</h3>
+          <p>Specializes in responsive design, animations, DOM scripting, and API integration.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="panel projects">
+      <h2 class="section-title">Selected Projects</h2>
+      <div class="projects-grid">
+        <article class="project-card">
+          <img src="https://picsum.photos/seed/p1/600/360" alt="" />
+          <div class="project-body">
+            <h3>Interactive Quiz & Carousel</h3>
+            <p>Responsive quiz with animated carousel and live Joke API integration.</p>
+            <div class="tags"><span>HTML</span><span>CSS</span><span>JS</span></div>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <img src="https://picsum.photos/seed/p2/600/360" alt="" />
+          <div class="project-body">
+            <h3>Portfolio Website (this)</h3>
+            <p>Multi-section portfolio that includes a To-Do app and Product listing with localStorage & sorting.</p>
+            <div class="tags"><span>PWA-ready</span><span>Animations</span></div>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <img src="https://picsum.photos/seed/p3/600/360" alt="" />
+          <div class="project-body">
+            <h3>Product Filtering UI</h3>
+            <p>Dynamic product grid with client-side filters and sort options for better UX.</p>
+            <div class="tags"><span>JS</span><span>UX</span></div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- TODO APP -->
+    <section id="todo" class="panel todo-section">
+      <h2 class="section-title">To-Do App (localStorage)</h2>
+      <div class="todo-wrap">
+        <form id="todo-form" class="todo-form">
+          <input id="todo-input" placeholder="Add new task and press Enter" autocomplete="off"/>
+          <button type="submit" class="btn">Add</button>
+        </form>
+
+        <div class="controls">
+          <div class="filters">
+            <button class="filter active" data-filter="all">All</button>
+            <button class="filter" data-filter="active">Active</button>
+            <button class="filter" data-filter="done">Completed</button>
+          </div>
+          <button id="clear-done" class="btn btn-sm">Clear Completed</button>
+        </div>
+
+        <ul id="todo-list" class="todo-list" aria-live="polite"></ul>
+      </div>
+    </section>
+
+    <!-- PRODUCTS -->
+    <section id="products" class="panel products-panel">
+      <h2 class="section-title">Product Listing — Filter & Sort</h2>
+
+      <div class="product-controls">
+        <div class="left">
+          <label>
+            Category:
+            <select id="category-filter">
+              <option value="all">All</option>
+            </select>
+          </label>
+        </div>
+
+        <div class="right">
+          <label>
+            Sort by:
+            <select id="sort-select">
+              <option value="default">Default</option>
+              <option value="price-asc">Price: Low → High</option>
+              <option value="price-desc">Price: High → Low</option>
+              <option value="rating-desc">Rating: High → Low</option>
+            </select>
+          </label>
+        </div>
+      </div>
+
+      <div id="product-grid" class="product-grid"></div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="panel contact">
+      <h2 class="section-title">Contact</h2>
+      <div class="contact-grid">
+        <form id="contact-form" class="contact-form">
+          <input placeholder="Your name" id="name" required />
+          <input placeholder="Email" id="email" type="email" required />
+          <textarea placeholder="Message" id="message" rows="5" required></textarea>
+          <button class="btn">Send Message</button>
+        </form>
+        <div class="contact-info">
+          <h3>Let's build something great.</h3>
+          <p>Available for internships & frontend roles. Skilled in building responsive, animated, and accessible UIs.</p>
+          <div class="meta">
+            <div><strong>Email</strong><br/>youremail@example.com</div>
+            <div><strong>Location</strong><br/>India</div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© <span id="year"></span> Srihitha• Built with ❤️ using HTML, CSS & JS</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
